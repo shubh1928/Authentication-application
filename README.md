@@ -68,6 +68,34 @@ NA
 
 ---
 
+# 📸 Screenshots
+
+## 🏠 Home Page
+<img width="1905" height="1009" alt="image" src="https://github.com/user-attachments/assets/c4debd48-1a38-4bce-996b-a295511277d6" />
+
+---
+
+## 🔐 Signup Page
+<img width="1890" height="1012" alt="image" src="https://github.com/user-attachments/assets/bd048878-d4c4-451c-944c-0a4c81a2f8b9" />
+
+---
+
+## 🔐 Login Page
+<img width="1901" height="1013" alt="image" src="https://github.com/user-attachments/assets/27e712b3-cd17-4ec5-be61-e039fd4f8f9c" />
+
+---
+
+## 📊 Dashboard
+<img width="1902" height="1013" alt="image" src="https://github.com/user-attachments/assets/53eebc32-8f81-42c7-8890-1f8426b4092c" />
+
+---
+
+## 👤 User Profile
+<img width="1901" height="1013" alt="image" src="https://github.com/user-attachments/assets/4ed41dd6-213b-4bf2-b98f-ba578bf5b33f" />
+
+---
+
+
 # ⚙️ Installation & Setup
 
 ## 1️⃣ Clone Repository
