@@ -17,10 +17,10 @@ This application provides secure authentication with support for:
 # 🚀 Live Demo
 
 ## Frontend
-https://your-frontend-url.vercel.app
+https://auth-app-front-omega.vercel.app/
 
 ## Backend API
-https://your-backend-url.onrender.com
+NA
 
 ---
 
